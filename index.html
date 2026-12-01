@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ajdesi9s · Witty tees for runners &amp; go-getters</title>
+<meta name="description" content="ajdesi9s: the A–Z Mindset series, funny running tees and work-from-home humour. Printed and shipped worldwide by Redbubble.">
+<meta name="theme-color" content="#0b0a0c">
+<meta property="og:title" content="ajdesi9s · Witty tees for runners & go-getters">
+<meta property="og:description" content="A–Z Mindset: find your letter. Funny running tees. Work-from-home humour.">
+<meta property="og:image" content="cover.jpg">
+<style>
+  :root{
+    --bg:#0b0a0c; --card:#161317; --card-hi:#1f1a1f; --line:#2a2329;
+    --text:#f5f1ec; --muted:#b3aaa6; --honey:#f2c27a; --ember:#e0784a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg);color-scheme:dark}
+  body{background:var(--bg);color:var(--text);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{font-weight:600;font-size:22px;letter-spacing:.5px;color:var(--honey)}
+  .top nav a{color:var(--muted);font-size:14px;margin-left:18px}
+  .top nav a:hover{color:var(--text)}
+
+  .hero{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/1;background:#1a1114 url(cover.jpg) center/cover no-repeat;box-shadow:0 20px 60px rgba(0,0,0,.55)}
+  .intro{text-align:center;padding:34px 0 8px}
+  .intro h1{font-size:clamp(26px,4vw,40px);font-weight:600;letter-spacing:.2px}
+  .intro p{color:var(--muted);max-width:640px;margin:10px auto 0}
+
+  .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:26px 0 30px}
+  .chip{background:transparent;border:1px solid var(--line);color:var(--muted);padding:9px 16px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;transition:.15s}
+  .chip:hover{color:var(--text);border-color:#4a3d44}
+  .chip[aria-pressed="true"]{background:var(--honey);border-color:var(--honey);color:#1c1215;font-weight:600}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;padding-bottom:40px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,background .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);background:var(--card-hi);border-color:#43363d}
+  .card .img{aspect-ratio:1/1;background:#201b20;overflow:hidden}
+  .card img{width:100%;height:100%;object-fit:cover;display:block}
+  .card .body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card h3{font-size:15px;font-weight:600;line-height:1.35}
+  .card .tag{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}
+  .card .cta{margin-top:auto;font-size:14px;color:var(--honey);font-weight:600}
+  .card:hover .cta{color:#ffd79a}
+
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:28px 0 46px;text-align:center}
+  footer a{color:var(--honey)}
+  footer p+p{margin-top:6px}
+  :focus-visible{outline:2px solid var(--honey);outline-offset:3px}
+  @media (max-width:600px){
+    .hero{aspect-ratio:2.2/1;border-radius:12px}
+    .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+    .card .body{padding:10px 11px 12px}
+    .card h3{font-size:13.5px}
+    .top nav a{margin-left:12px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#">ajdesi9s</a>
+    <nav>
+      <a href="https://www.instagram.com/ajdesi9s/" rel="noopener">Instagram</a>
+      <a href="https://in.pinterest.com/ajaygandhewar2/" rel="noopener">Pinterest</a>
+    </nav>
+  </header>
+
+  <div class="hero" role="img" aria-label="ajdesi9s designs over a golden-hour sunset"></div>
+
+  <section class="intro">
+    <h1>Witty tees for runners &amp; go-getters</h1>
+    <p>The A–Z Mindset series (one letter, two words, a better you), funny running tees and work-from-home humour. Tap a design to see every product it comes on.</p>
+  </section>
+
+  <div class="filters" role="group" aria-label="Filter designs">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="az" aria-pressed="false">A–Z Mindset</button>
+    <button class="chip" data-f="run" aria-pressed="false">Running &amp; Fitness</button>
+    <button class="chip" data-f="wfh" aria-pressed="false">Work-from-home Mom</button>
+    <button class="chip" data-f="more" aria-pressed="false">Halloween &amp; More</button>
+  </div>
+
+  <main class="grid" id="grid"></main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Designed by Ajay Gandhewar, architect &amp; photographer, Mumbai.</p>
+    <p>Every product is printed on demand and shipped worldwide by <a href="https://www.redbubble.com/people/ajdesi9s/shop" rel="noopener">Redbubble</a>. Prices and checkout are on Redbubble.</p>
+  </div>
+</footer>
+
+<script>
+// [Redbubble work id, title, group, product image path from the shop page (1 Dec 2026)]
+const D = [
+ ["57627705","Aspire & Attain","az","6294787638.7705/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["57628036","Believe & Become","az","6294792004.8036/ur,throw_pillow_couch_small,square,600x600.jpg"],
+ ["57628386","Covet & Create","az","6294791412.8386/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["57628688","Dream & Deliver","az","6294793790.8688/icr,iphone_18_pro_soft,back,a,x600-pad,600x600,f8f8f8.jpg"],
+ ["57629648","Endure & Emerge","az","6294794604.9648/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["57630086","Focus & Fulfil","az","6294800656.0086/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["57631202","Gratitude & Grace","az","6294800951.1202/s,fitted_tee,f,101010:01c5ca27c6,front,square_product,x600.jpg"],
+ ["57632451","Hustle & Have","az","6294801916.2451/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["57633233","Inspire & Invent","az","6294800278.3233/s,longsleeve_tee,f,101010:01c5ca27c6.jpg"],
+ ["58434251","Joyous & Jammy","az","6294802783.4251/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["58434887","Keen & Kind","az","6294808721.4887/s,relaxed_tshirt,f,020303:8adfa8eb6d.jpg"],
+ ["58437265","Live & Love","az","6294823253.7265/ur,classic_mug_right,full,600x600.jpg"],
+ ["58437944","Majestic & Magnanimous","az","6297356253.7944/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["58438658","Natty & Nimble","az","6294825652.8658/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["58439354","Original & Opportune","az","6297342017.9354/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["58440011","Passion & Persevere","az","6297329640.0011/s,oversize_tee,flatlay,000000:44f0b734a5.jpg"],
+ ["58440599","Quip & Quick","az","6294845740.0599/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["58441945","Rapt & Real","az","6294848231.1945/s,relaxed_tshirt,f,020303:8adfa8eb6d.jpg"],
+ ["58442735","Smart & Spunky","az","6294850417.2735/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["58443562","Think & Thrive","az","6294851861.3562/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["58444355","Uncanny & Undaunted","az","6294891120.4355/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["58445173","Versed & Valiant","az","6294894593.5173/tst,small,507x507-pad,600x600,f8f8f8.jpg"],
+ ["58446355","Witty & Waft","az","6294896521.6355/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["58446980","Xany & Xenial","az","6294900935.6980/s,essential_tee,f,101010:01c5ca27c6.jpg"],
+ ["58447560","Yin & Yang","az","6294903190.7560/s,raglan_tee,f,101010~fafafa:9dca97ff57.jpg"],
+ ["58448294","Zany & Zappy","az","6294905735.8294/st,small,507x507-pad,600x600,f8f8f8.jpg"],
+
+ ["55623967","Run Not Rum","run","6297021978.3967/ur,classic_mug_right,full,600x600.jpg"],
+ ["55625327","Your Pace Or Mine??","run","6297018464.5327/s,triblend_tee,flatlay,triblend_green,front,square_product,x600.1.jpg"],
+ ["55619812","Please Don't Hit Me With Your Car","run","6297020837.9812/s,pullover_hoodie,f,fafafa:ca443f4786.jpg"],
+ ["55620858","Running a Marathon Takes Balls","run","6297021639.0858/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["55623466","No Bailouts, I'm Running for Presidency","run","6297023374.3466/icr,samsung_galaxy_s26_soft,back,a,x600-pad,600x600,f8f8f8.jpg"],
+ ["55624545","Work Out To Fulfill A Dream","run","6297280722.4545/s,oversize_tee,flatlay,ffffff:affd82b53f.jpg"],
+ ["57484318","YOGA: Your Optimistic Great Attitude (white)","run","6297283228.4318/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["57483863","YOGA: Your Optimistic Great Attitude","run","6297284211.3863/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["55044148","YOGA: Your Gain","run","1539789616.4148/s,v_neck_tee,flatlay,101010:01c5ca27c6,front,square_product,x600.jpg"],
+ ["55621315","I'm Never Doing This Again!","run","6297284863.1315/s,essential_tee,f,fafafa:ca443f4786.jpg"],
+ ["55618845","What's Meant For You Won't Zoom Past You","run","6297285554.8845/st,small,507x507-pad,600x600,f8f8f8.jpg"],
+ ["55620229","Keep Going! You Didn't Run This Far","run","6297286477.0229/s,boxy_tee,flatlay,ffffff:affd82b53f.1.jpg"],
+ ["55619469","How Much Longer??? It Sucks!!!","run","6297287001.9469/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+
+ ["56450712","I'm Super Mom, I Work Like I Don't Have Kids","wfh","1605948626.0712/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["56522728","Work From Home Made Me Super Duper Mom","wfh","1609312250.2728/s,premium_tee,f,fafafa:ca443f4786,front,square_product,x600.1.jpg"],
+ ["56521658","Work Is Under Control, Wish I Could Say the Same About Kids","wfh","1609260175.1658/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
+ ["56522396","Be Quick on the Zoom Call","wfh","1609296549.2396/s,oversized_sweatshirt,flatlay,c5d6e3:49481181e5,front,square_product,x600.jpg"],
+ ["56521015","This Mom Is in Beta Testing Mode","wfh","1609229178.1015/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["56521312","Working Mom Needs a Break Too","wfh","1609242956.1312/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["56521942","Have Patience, I'm Upgrading My Multitasking","wfh","1609274302.1942/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["56522141","Kids Are Exhausting, Work Feels Like Vacation","wfh","1609284488.2141/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["54871282","Work From Home","wfh","1531553136.1282/swa,poster,8x10,none,ffffff:affd82b53f,desk_wall,product_square,600x600.jpg"],
+
+ ["58938118","Pum-skull-kin","more","1719686423.8118/s,v_neck_tee,flatlay,101010:01c5ca27c6,front,square_product,x600.jpg"],
+ ["58835515","Trick or Treat, Givemeeeoow!!!","more","1715752157.5515/s,zipped_hoodie,f,081a2e:18137d705a,front,square_product,x600.1.jpg"],
+ ["58784458","Halloween","more","1713801005.4458/s,essential_tee,f,fafafa:ca443f4786.jpg"],
+ ["58784079","Halloween 2020","more","1713786700.4079/s,essential_tee,f,fafafa:ca443f4786.jpg"],
+ ["54873685","Wife Is Always Right","more","1531668139.3685/swa,poster,8x10,none,ffffff:affd82b53f,desk_wall,product_square,600x600.jpg"],
+ ["54874030","Looking for Work","more","1531685310.4030/s,classic_tee,f,fafafa:ca443f4786.1.jpg"],
+ ["54873357","Motivational Nature","more","1531653299.3357/s,relaxed_tshirt,f,ebe3d1:09f0675ce6.jpg"],
+ ["54856130","I Give a Damn!","more","1530841204.6130/s,fitted_v_neck,f,fafafa:ca443f4786,front,square_product,x600.jpg"]
+];
+const LABEL = {az:"A–Z Mindset", run:"Running & Fitness", wfh:"Work-from-home Mom", more:"Halloween & More"};
+
+// Rebuild the full Redbubble image URL from the shortened path above.
+function imgUrl(p){
+  let [id, rest] = p.split("/");
+  if (rest.startsWith("s,")) {
+    rest = "ssrco," + rest.slice(2).replace(",f,", ",flatlay_01,");
+    if (!rest.includes(",front,")) rest = rest.replace(/(\.1)?\.jpg$/, ",front,product_square,x600$1.jpg");
+  }
+  return "https://ih1.redbubble.net/image." + id + "/" + rest;
+}
+
+const grid = document.getElementById("grid");
+grid.innerHTML = D.map(([id, title, g, img]) => `
+  <a class="card" data-g="${g}" href="https://www.redbubble.com/shop/ap/${id}" rel="noopener">
+    <div class="img"><img loading="lazy" referrerpolicy="no-referrer" src="${imgUrl(img)}" alt="${title.replace(/"/g,"&quot;")}"></div>
+    <div class="body">
+      <span class="tag">${LABEL[g]}</span>
+      <h3>${title}</h3>
+      <span class="cta">Shop this design →</span>
+    </div>
+  </a>`).join("");
+
+document.querySelectorAll(".chip").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b === btn));
+  const f = btn.dataset.f;
+  grid.querySelectorAll(".card").forEach(c => c.hidden = !(f === "all" || c.dataset.g === f));
+}));
+</script>
+</body>
+</html>
