@@ -71,7 +71,10 @@
   footer p+p{margin-top:6px}
   :focus-visible{outline:2px solid var(--honey);outline-offset:3px}
   @media (max-width:600px){
-    .hero{aspect-ratio:2.2/1;border-radius:12px}
+    .hero{aspect-ratio:6/5;border-radius:12px}
+    .hero .sky{background-image:url(cover-mobile.jpg)}
+    .hero .sun{left:82%;top:84%;width:70%}
+    .hero .sky::after{background:linear-gradient(105deg,transparent 30%,rgba(255,190,110,.22) 45%,rgba(255,220,160,.30) 50%,rgba(255,190,110,.22) 55%,transparent 70%);background-size:250% 100%;animation-duration:8s}
     .grid{grid-template-columns:repeat(2,1fr);gap:12px}
     .card .body{padding:10px 11px 12px}
     .card h3{font-size:13.5px}
@@ -85,7 +88,7 @@
     <a class="brand" href="#">ajdesi9s</a>
     <nav>
       <a href="https://www.instagram.com/ajdesi9s/" rel="noopener">Instagram</a>
-      <a href="https://in.pinterest.com/ajaygandhewar2/" rel="noopener">Pinterest</a>
+      <a href="https://www.pinterest.com/ajaygandhewar2/" rel="noopener">Pinterest</a>
     </nav>
   </header>
 
@@ -212,7 +215,8 @@ grid.querySelectorAll(".card").forEach((c, i) => c.style.animationDelay = Math.m
   const ctx = cv.getContext("2d"); let W, H; const dots = [];
   function size(){ const r = cv.getBoundingClientRect(); W = cv.width = r.width * devicePixelRatio; H = cv.height = r.height * devicePixelRatio; }
   size(); addEventListener("resize", size);
-  for (let i = 0; i < 38; i++) dots.push({x: Math.random(), y: Math.random(), r: .6 + Math.random() * 1.8, s: .0006 + Math.random() * .0012, w: Math.random() * 6.28});
+  const phone = innerWidth < 600;
+  for (let i = 0; i < (phone ? 30 : 38); i++) dots.push({x: Math.random(), y: Math.random(), r: (phone ? 1.6 : .6) + Math.random() * (phone ? 2.4 : 1.8), s: (.0006 + Math.random() * .0012) * (phone ? 1.6 : 1), w: Math.random() * 6.28});
   (function tick(){
     ctx.clearRect(0, 0, W, H);
     for (const d of dots) {
