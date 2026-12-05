@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ajdesi9s · Witty tees for runners &amp; go-getters</title>
-<meta name="description" content="ajdesi9s: the A–Z Mindset series, funny running tees and work-from-home humour. Printed and shipped worldwide by Redbubble.">
+<title>ajdesi9s · Japanese woodblock prints &amp; witty tees</title>
+<meta name="description" content="ajdesi9s: Japanese woodblock (ukiyo-e) prints from original photographs, the A–Z Mindset series, funny running tees and work-from-home humour. Printed and shipped worldwide by Redbubble.">
 <meta name="theme-color" content="#0b0a0c">
-<meta property="og:title" content="ajdesi9s · Witty tees for runners & go-getters">
-<meta property="og:description" content="A–Z Mindset: find your letter. Funny running tees. Work-from-home humour.">
+<meta property="og:title" content="ajdesi9s · Japanese woodblock prints & witty tees">
+<meta property="og:description" content="New Japanese woodblock prints. A–Z Mindset: find your letter. Funny running tees. Work-from-home humour.">
 <meta property="og:image" content="cover.jpg">
 <style>
   :root{
@@ -95,12 +95,13 @@
   <div class="hero" role="img" aria-label="ajdesi9s designs over a golden-hour sunset"><div class="sky"></div><div class="sun"></div><canvas id="embers"></canvas></div>
 
   <section class="intro">
-    <h1>Witty tees for runners &amp; go-getters</h1>
-    <p>The A–Z Mindset series (one letter, two words, a better you), funny running tees and work-from-home humour. Tap a design to see every product it comes on.</p>
+    <h1>Japanese woodblock prints &amp; witty tees</h1>
+    <p><strong>New:</strong> Japanese woodblock (ukiyo-e) prints made from my own photographs, for walls, mugs and tees. Plus the A–Z Mindset series (one letter, two words, a better you), funny running tees and work-from-home humour. Tap a design to see every product it comes on.</p>
   </section>
 
   <div class="filters" role="group" aria-label="Filter designs">
     <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="wood" aria-pressed="false">Woodblock Prints</button>
     <button class="chip" data-f="az" aria-pressed="false">A–Z Mindset</button>
     <button class="chip" data-f="run" aria-pressed="false">Running &amp; Fitness</button>
     <button class="chip" data-f="wfh" aria-pressed="false">Work-from-home Mom</button>
@@ -123,6 +124,36 @@
 <script>
 // [Redbubble work id, title, group, product image path from the shop page (1 Dec 2026)]
 const D = [
+["","Golden Cactus Bloom","wood","wood/01.jpg"],
+ ["","Crimson Evening","wood","wood/02.jpg"],
+ ["","River of Ribbons","wood","wood/03.jpg"],
+ ["","Lightning Over the Night Sea","wood","wood/04.jpg"],
+ ["","Orange Dahlia","wood","wood/05.jpg"],
+ ["","The Forest Road","wood","wood/07.jpg"],
+ ["","White Feather Bloom","wood","wood/08.jpg"],
+ ["","Amanogawa: River of Stars","wood","wood/09.jpg"],
+ ["","Misty Peaks","wood","wood/10.jpg"],
+ ["","The Tempest Over the City","wood","wood/11.jpg"],
+ ["","Path of Flame Blossoms","wood","wood/12.jpg"],
+ ["","Sunset Pond Ripples","wood","wood/13.jpg"],
+ ["","Twin Pink Blooms","wood","wood/14.jpg"],
+ ["","Mimosa Puff","wood","wood/15.jpg"],
+ ["","Rising Sun Window","wood","wood/16.jpg"],
+ ["","Bamboo in the Wind","wood","wood/17.jpg"],
+ ["","Red Gerbera","wood","wood/18.jpg"],
+ ["","Serenity at Dusk","wood","wood/19.jpg"],
+ ["","Pines in the Evening Wind","wood","wood/20.jpg"],
+ ["","Golden Shower Blossoms","wood","wood/21.jpg"],
+ ["","Sunset Over the Bay","wood","wood/22.jpg"],
+ ["","Red Sun Wisps","wood","wood/23.jpg"],
+ ["","Valley at Sundown","wood","wood/24.jpg"],
+ ["","Lupin Spire","wood","wood/25.jpg"],
+ ["","Snapdragon Spire","wood","wood/26.jpg"],
+ ["","A World in a Drop","wood","wood/27.jpg"],
+ ["","Dew Web and Berries","wood","wood/28.jpg"],
+ ["","Sudden Shower Over the Grass","wood","wood/29.jpg"],
+ ["","Calla Lily","wood","wood/30.jpg"],
+ ["","Globe Thistle","wood","wood/31.jpg"],
  ["57627705","Aspire & Attain","az","6294787638.7705/s,classic_tee,f,101010:01c5ca27c6.1.jpg"],
  ["57628036","Believe & Become","az","6294792004.8036/ur,throw_pillow_couch_small,square,600x600.jpg"],
  ["57628386","Covet & Create","az","6294791412.8386/s,essential_tee,f,101010:01c5ca27c6.jpg"],
@@ -183,7 +214,7 @@ const D = [
  ["54873357","Motivational Nature","more","1531653299.3357/s,relaxed_tshirt,f,ebe3d1:09f0675ce6.jpg"],
  ["54856130","I Give a Damn!","more","1530841204.6130/s,fitted_v_neck,f,fafafa:ca443f4786,front,square_product,x600.jpg"]
 ];
-const LABEL = {az:"A–Z Mindset", run:"Running & Fitness", wfh:"Work-from-home Mom", more:"Halloween & More"};
+const LABEL = {wood:"Woodblock Print", az:"A–Z Mindset", run:"Running & Fitness", wfh:"Work-from-home Mom", more:"Halloween & More"};
 
 // Rebuild the full Redbubble image URL from the shortened path above.
 function imgUrl(p){
@@ -197,8 +228,8 @@ function imgUrl(p){
 
 const grid = document.getElementById("grid");
 grid.innerHTML = D.map(([id, title, g, img]) => `
-  <a class="card" data-g="${g}" href="https://www.redbubble.com/shop/ap/${id}" rel="noopener">
-    <div class="img"><img loading="lazy" referrerpolicy="no-referrer" src="${imgUrl(img)}" alt="${title.replace(/"/g,"&quot;")}"></div>
+  <a class="card" data-g="${g}" href="${id ? "https://www.redbubble.com/shop/ap/" + id : "https://www.redbubble.com/people/ajdesi9s/shop?sortOrder=recent"}" rel="noopener">
+    <div class="img"><img loading="lazy" referrerpolicy="no-referrer" src="${img.startsWith("wood/") ? img : imgUrl(img)}" alt="${title.replace(/"/g,"&quot;")}"></div>
     <div class="body">
       <span class="tag">${LABEL[g]}</span>
       <h3>${title}</h3>
